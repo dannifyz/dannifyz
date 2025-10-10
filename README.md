@@ -2,9 +2,9 @@
 
 ## 💻 About me
 
-> I'm a **Computer Engineering** student at **Chulalongkorn University** with a passion for ***backend development***, seeking an internship to strengthen technical expertise and contribute to team success.
+> I'm a **`Computer Engineering`** student at **`Chulalongkorn University`** with a passion for ***`backend development`***, seeking an internship to strengthen technical expertise and contribute to team success.
 
-#
+## 🛰️ Technical Skills
 
 ### Programming Languages
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
